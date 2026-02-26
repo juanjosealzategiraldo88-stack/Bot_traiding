@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto Template Studio</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Auto Template Studio</h1>
+      <p>Crea y genera plantillas automáticamente en segundos.</p>
+
+      <section class="grid">
+        <div class="card">
+          <h2>1) Plantillas disponibles</h2>
+          <select id="templateSelect"></select>
+          <pre id="templatePreview"></pre>
+        </div>
+
+        <div class="card">
+          <h2>2) Variables (JSON)</h2>
+          <textarea id="variablesInput" rows="10">{
+  "nombre": "Ana",
+  "empresa": "NovaTech",
+  "fecha_inicio": "2026-03-01"
+}</textarea>
+          <button id="generateBtn">Generar contenido</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Resultado</h2>
+        <pre id="result"></pre>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
